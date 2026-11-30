@@ -6,6 +6,10 @@ I'm a Computer Science student who enjoys transforming ideas into practical soft
 
 ##  Projects
 
+🔹 **AI-Based Source Code Vulnerability Detection System**  
+A hybrid security analysis tool that detects common vulnerabilities in Java source code using Machine Learning + rule-based analysis.  
+  🔗 [View Project](https://github.com/LatikaMadankar/AI-Based-Source-Code-Vulnerability-Detector)
+
 🔹 **LexoAI-ChatBot**  
 AI-powered virtual assistant that answers user questions instantly through natural, human-like conversations.  
   🔗 [View Project](https://github.com/LatikaMadankar/LexoAI-ChatBot)
@@ -13,10 +17,6 @@ AI-powered virtual assistant that answers user questions instantly through natur
 🔹 **TongueTwist**  
 Multilingual web app that improves pronunciation by practicing speech-based tongue twisters with real-time accuracy scoring.  
   🔗 [View Project](https://github.com/LatikaMadankar/TongueTwist)
-
-🔹 **AI-Based Source Code Vulnerability Detection System**  
-A hybrid security analysis tool that detects common vulnerabilities in Java source code using Machine Learning + rule-based analysis.  
-  🔗 [View Project](https://github.com/LatikaMadankar/AI-Based-Source-Code-Vulnerability-Detector)
 
 ##  Tech Stack
 
